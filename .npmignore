@@ -1,0 +1,6 @@
+.env
+*.pem
+tests/
+node_modules/
+.gitignore
+private.key

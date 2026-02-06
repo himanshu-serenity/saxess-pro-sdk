@@ -1,0 +1,45 @@
+{
+  "name": "@saxess-pro/client-auth",
+  "version": "1.0.1",
+  "description": "Saxess Pro OIDC CIBA Authentication SDK",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "dev": "ts-node src/index.ts",
+    "test:sdk": "ts-node tests/client.test.ts",
+    "prepublishOnly": "npm run build"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "axios": "^1.13.4",
+    "jsonwebtoken": "^9.0.3",
+    "paseto": "^3.1.4"
+  },
+  "devDependencies": {
+    "@types/jsonwebtoken": "^9.0.10",
+    "@types/node": "^25.2.0",
+    "dotenv": "^17.2.3",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  },
+  "keywords": [
+    "saxess",
+    "saxess-pro",
+    "authentication",
+    "auth",
+    "ciba",
+    "openid",
+    "oauth",
+    "paseto",
+    "biometric",
+    "sdk",
+    "identity"
+  ]
+}
